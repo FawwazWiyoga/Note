@@ -77,18 +77,3 @@ Lalu buka `http://<IP-LOKAL-KOMPUTER>:3000` di browser HP Anda.
 
 ---
 
-## Build & Pengujian
-
-```bash
-# Pemeriksaan tipe TypeScript
-npx tsc --noEmit
-
-# Menjalankan unit test (Vitest)
-npm test
-
-# Build produksi
-npm run build
-
-# Menjalankan hasil build produksi
-npm run start
-```
